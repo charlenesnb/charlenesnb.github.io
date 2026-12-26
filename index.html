@@ -150,7 +150,8 @@ nav .cta{min-height:38px;margin:0 4px;padding:0 16px;background:#ededf0;color:#0
 nav .cta:hover{background:#fff;color:#0b0b0f}
 html.light nav .cta{background:#101016;color:#fff}
 section[id]{scroll-margin-top:0}
-.about p{max-width:720px;font-size:clamp(20px,2.4vw,28px);line-height:1.5}
+.about p{max-width:640px;font-size:17px;line-height:1.75;color:#c4c4cc}
+html.light .about p{color:#55555f}
 @media(max-width:860px){nav{font-size:13px}nav a{padding:0 9px}nav .brand{font-size:13px;gap:6px}#theme{width:40px}}
 .who{text-transform:uppercase;font-size:15px;letter-spacing:.02em;color:#c4c4cc;animation:up .7s both}
 h1 .accent i{color:#a9a0ff;animation-delay:.28s}
@@ -210,6 +211,9 @@ html.light h1 .accent i{background-image:linear-gradient(100deg,#4f4ed0 25%,#b04
 @media(prefers-reduced-motion:reduce){h1 .accent i{background:none;color:#a9a0ff}}
 h1 span.accent{padding-bottom:0;margin-bottom:-.18em}
 h1 .accent i{padding-bottom:.18em}
+.me{display:grid;grid-template-columns:320px 1fr;gap:56px;align-items:center}
+.me img{display:block;width:100%;height:auto;border-radius:24px;border:1px solid rgba(255,255,255,.09)}
+@media(max-width:860px){.me{grid-template-columns:1fr;gap:32px}.me img{max-width:320px}}
 </style>
 </head>
 <body>
@@ -262,13 +266,16 @@ h1 .accent i{padding-bottom:.18em}
   <h2 class="reveal">Research &amp; talks</h2>
   <article class="pub"><h3>Deep Learning for Smartphone-Based Human Activity Recognition Using Multi-sensor Fusion</h3><p>2018 · EAI wireless internet conference, Taipei · San Buenaventura, Tiglao, Atienza</p></article>
   <article class="pub"><h3>Basic Human Activity Recognition based on sensor fusion in smartphones</h3><p>2017 · IFIP/IEEE Symposium on Integrated Network and Service Management, Lisbon · San Buenaventura, Tiglao</p></article>
-  <article class="pub"><h3>Building Contextual Information Retrieval Systems with Large Language Models</h3><p>2023 · ODSC West, San Francisco</p></article>
+  <article class="pub"><h3>Building Contextual Information Retrieval Systems with Large Language Models</h3><p>2023 · Speaker · ODSC West, San Francisco</p></article>
   <p class="all"><a class="btn" href="research.html">Show all research <span>→</span></a></p>
 </section>
 
 <section class="wrap block about" id="about">
   <h2 class="reveal">About</h2>
-  <p class="reveal">I’m Chaine, an AI engineer and entrepreneur in Paris, born in the Philippines. I started in electronics engineering and IoT, then moved into machine learning.</p>
+  <div class="me">
+    <img class="reveal" src="portrait.png" width="1000" height="1000" alt="Portrait of Chaine San Buenaventura drawn in purple lines">
+    <p class="reveal">I’m Chaine, an AI engineer, technical founder and researcher based in Paris. My background spans computer science, electronics engineering and deep learning, with experience across both academic research and building AI systems in production. Today, I focus on agentic systems, large language models and the engineering behind reliable, intelligent applications.</p>
+  </div>
 </section>
 
 <section class="block" id="stack">
@@ -289,6 +296,7 @@ h1 .accent i{padding-bottom:.18em}
   <h2 class="reveal">Let’s build.</h2>
   <p>Freelance and fractional work, from Paris.</p>
   <a class="btn solid" href="mailto:chainesanbuenaventura9@gmail.com">Email me <span>→</span></a>
+  <a class="btn ghost" href="https://www.linkedin.com/in/chaine-san-buenaventura-676070bb" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
   <p class="fine">Charlène “Chaine” San Buenaventura</p>
 </div></footer>
 <script>
